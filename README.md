@@ -87,6 +87,18 @@ python sunnify_cli.py download "https://open.spotify.com/playlist/..."
 
 ---
 
+## 🌐 Cliente Web (Bun + Next.js)
+
+El repositorio incluye un cliente web en `web-app/sunnify-webclient` ejecutado con **Bun**:
+
+```bash
+cd web-app/sunnify-webclient
+bun install
+bun dev
+```
+
+---
+
 ## 🧪 Pruebas Unitarias
 
 Para ejecutar la suite de pruebas completa:

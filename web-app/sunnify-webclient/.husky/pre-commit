@@ -1,1 +1,1 @@
-cd web-app/sunnify-webclient && npx lint-staged
+cd web-app/sunnify-webclient && bunx lint-staged

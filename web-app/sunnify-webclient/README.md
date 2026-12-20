@@ -1,69 +1,55 @@
-<div align="center">
+# 🎵 Sunnify Web Client (Next.js)
 
-# Sunnify Web Client (Next.js)
+Frontend web de Sunnify, desarrollado con Next.js 15, Tailwind CSS, shadcn/ui y ejecutado con **Bun**.
 
-<em>Frontend for the Sunnify stack. Built with Next.js 15, Tailwind CSS, and shadcn/ui.</em>
+## 1. 📋 Requisitos Previos
 
-</div>
+- **Bun** 1.0 o superior.
+- Una API de backend activa (despliegue en Render o Flask en local).
 
----
+## 2. 🚀 Desarrollo Local
 
-## Prerequisites
-
-- Node.js 22 or newer
-- A running backend API (Render deployment or local Flask)
-
----
-
-## Local Development
-
-1. Install dependencies
+1. Instalá las dependencias:
 
 ```bash
-npm install
+bun install
 ```
 
-2. Start the dev server
+2. Iniciá el servidor de desarrollo:
 
 ```bash
-npm run dev
+bun dev
 ```
 
-Open `http://localhost:3000`.
+Abrí `http://localhost:3000`.
 
----
+## 3. 🌐 Endpoint de la API
 
-## API Endpoint
+Por defecto, el cliente apunta al backend en Render:
 
-The client points to the Render-hosted backend by default:
-
-```
+```text
 https://sunnify-spotify-downloader.onrender.com/api/scrape-playlist
 ```
 
-For local development, update `components/sunnify-app.tsx` or use environment variables.
+Para desarrollo local, actualizá `components/sunnify-app.tsx` o usá variables de entorno.
 
----
+## 4. 🛠️ Scripts Disponibles
 
-## Scripts
+| Comando             | Descripción                                 |
+| :------------------ | :------------------------------------------ |
+| `bun dev`           | Inicia el servidor de desarrollo de Next.js |
+| `bun run build`     | Compila la aplicación para producción       |
+| `bun start`         | Inicia el servidor de producción            |
+| `bun run lint`      | Ejecuta el linter del proyecto              |
+| `bun run typecheck` | Verifica los tipos con TypeScript           |
+| `bun run format`    | Formatea el código con Prettier             |
 
-- `npm run dev` start Next.js dev server
-- `npm run build` production build
-- `npm start` run the production server
-- `npm run lint` lint the codebase
-- `npm run typecheck` run TypeScript type checking
-- `npm run format` format code with Prettier
+## 5. 🔧 Solución de Problemas
 
----
+- **Arranques en frío**: El plan gratuito de Render se suspende tras inactividad; la primera consulta puede demorar hasta 50 segundos.
+- **Errores de CORS**: El backend Flask usa `flask-cors`, que permite todos los orígenes por defecto.
+- **Errores de compilación**: Verificá tener **Bun** instalado y ejecutá `bun install` primero.
 
-## Troubleshooting
+## 6. 📄 Licencia
 
-- **Cold starts**: The Render free tier spins down after inactivity. First request may take up to 50 seconds.
-- **CORS errors**: The Flask backend uses `flask-cors` which allows all origins by default.
-- **Build failures**: Ensure Node.js 22+ and run `npm install` first.
-
----
-
-## License
-
-See the repository root `LICENSE`.
+Consultá el archivo `LICENSE` en la raíz del repositorio.

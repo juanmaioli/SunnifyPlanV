@@ -1,6 +1,6 @@
 {
   "name": "sunnify-webclient",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "description": "Web client for Sunnify - fetch Spotify playlist and track metadata in the browser. Companion to the desktop downloader.",
   "keywords": [
@@ -26,18 +26,17 @@
     "url": "https://github.com/sunnypatell/sunnify-spotify-downloader/issues"
   },
   "engines": {
-    "node": ">=24",
-    "npm": ">=10"
+    "bun": ">=1.0.0"
   },
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
-    "lint": "next lint",
-    "typecheck": "tsc --noEmit",
-    "format": "prettier --write .",
-    "format:check": "prettier --check .",
-    "prepare": "cd ../.. && husky web-app/sunnify-webclient/.husky || true"
+    "dev": "bun --bun next dev",
+    "build": "bun --bun next build",
+    "start": "bun --bun next start",
+    "lint": "bun --bun next lint",
+    "typecheck": "bunx tsc --noEmit",
+    "format": "bunx prettier --write .",
+    "format:check": "bunx prettier --check .",
+    "prepare": "cd ../.. && bunx husky web-app/sunnify-webclient/.husky || true"
   },
   "dependencies": {
     "@radix-ui/react-accordion": "^1.3.1",
